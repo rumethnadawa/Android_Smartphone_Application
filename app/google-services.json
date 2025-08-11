@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "865009297959",
+    "project_id": "rumeth-todo-list-app",
+    "storage_bucket": "rumeth-todo-list-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865009297959:android:f46e754f52dc7d2bd7fc02",
+        "android_client_info": {
+          "package_name": "com.rumeth.todolistnew"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4Mo3_FbZNV_Z0RuLflRnA3u9Nh4I-WJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

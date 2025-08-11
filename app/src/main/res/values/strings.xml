@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Rumeth\'s Todo List</string>
+    <string name="welcome_message">Welcome to Rumeth\'s TO DO List!</string>
+    <string name="developer_info">This App was developed by JARN Jayasinghe (D/BCE/23/0013).\nBuild: 2025-06-22 17:07:28 UTC</string>
+    <string name="go_to_lists">Go to Lists</string>
+    <string name="my_lists">My Lists</string>
+    <string name="add_list">Add List</string>
+    <string name="add_item">Add Item</string>
+    <string name="edit_list">Edit List</string>
+    <string name="edit_item">Edit Item</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="search">Search</string>
+    <string name="backup_to_cloud">Backup</string>
+    <string name="restore_from_cloud">Restore</string>
+    <string name="list_title_hint">Enter list title</string>
+    <string name="item_description_hint">Enter item description</string>
+    <string name="search_hint">Search lists and items...</string>
+    <string name="no_lists_found">No lists found</string>
+    <string name="no_items_found">No items found</string>
+    <string name="empty_list_title">List title cannot be empty</string>
+    <string name="empty_item_description">Item description cannot be empty</string>
+
+    <!-- Cloud sync specific -->
+    <string name="cloud_backup_title">Cloud Backup</string>
+    <string name="cloud_restore_title">Cloud Restore</string>
+    <string name="sign_in_required">Please sign in to use cloud features</string>
+    <string name="backup_success">Backup completed successfully</string>
+    <string name="restore_success">Restore completed successfully</string>
+    <string name="sync_in_progress">Syncing with cloud...</string>
+    <string name="auth_status_signed_in">Signed in as: %s</string>
+    <string name="auth_status_signed_out">Not signed in - Cloud sync unavailable</string>
+
+    <!-- Items screen specific -->
+    <string name="progress">Progress</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="mark_incomplete">Mark Incomplete</string>
+    <string name="clear_completed">Clear Completed</string>
+    <string name="mark_all_complete">Mark All Complete</string>
+    <string name="mark_all_incomplete">Mark All Incomplete</string>
+</resources>

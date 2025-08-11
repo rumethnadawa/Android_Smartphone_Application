@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary_blue">#FF1E40AF</color>
+    <color name="primary_blue_light">#FF3B82F6</color>
+    <color name="primary_blue_dark">#FF1E3A8A</color>
+    <color name="primary_blue_50">#FFEFF6FF</color>
+    <color name="primary_blue_100">#FFDBEAFE</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary_indigo">#FF6366F1</color>
+    <color name="secondary_indigo_light">#FF818CF8</color>
+    <color name="secondary_indigo_dark">#FF4F46E5</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_emerald">#FF10B981</color>
+    <color name="accent_emerald_light">#FF34D399</color>
+    <color name="accent_emerald_dark">#FF059669</color>
+
+    <!-- Status Colors -->
+    <color name="success">#FF10B981</color>
+    <color name="success_light">#FF6EE7B7</color>
+    <color name="success_bg">#FFECFDF5</color>
+
+    <color name="warning">#FFF59E0B</color>
+    <color name="warning_light">#FFFBBF24</color>
+    <color name="warning_bg">#FFFFFBEB</color>
+
+    <color name="error">#FFEF4444</color>
+    <color name="error_light">#FFF87171</color>
+    <color name="error_bg">#FFFEF2F2</color>
+
+    <color name="info">#FF3B82F6</color>
+    <color name="info_light">#FF93C5FD</color>
+    <color name="info_bg">#FFEFF6FF</color>
+
+    <!-- Neutral Colors -->
+    <color name="neutral_50">#FFFAFAFA</color>
+    <color name="neutral_100">#FFF5F5F5</color>
+    <color name="neutral_200">#FFEEEEEE</color>
+    <color name="neutral_300">#FFE0E0E0</color>
+    <color name="neutral_400">#FFBDBDBD</color>
+    <color name="neutral_500">#FF9E9E9E</color>
+    <color name="neutral_600">#FF757575</color>
+    <color name="neutral_700">#FF616161</color>
+    <color name="neutral_800">#FF424242</color>
+    <color name="neutral_900">#FF212121</color>
+
+    <!-- Surface Colors -->
+    <color name="surface_primary">#FFFFFFFF</color>
+    <color name="surface_secondary">#FFFAFAFA</color>
+    <color name="surface_elevated">#FFFFFFFF</color>
+    <color name="surface_variant">#FFF5F5F5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FF1F2937</color>
+    <color name="text_secondary">#FF6B7280</color>
+    <color name="text_tertiary">#FF9CA3AF</color>
+    <color name="text_disabled">#FFD1D5DB</color>
+    <color name="text_on_primary">#FFFFFFFF</color>
+    <color name="text_on_surface">#FF1F2937</color>
+
+    <!-- Border Colors -->
+    <color name="border_light">#FFE5E7EB</color>
+    <color name="border_medium">#FFD1D5DB</color>
+    <color name="border_dark">#FF9CA3AF</color>
+
+    <!-- Legacy Colors (for backward compatibility) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#FFF5F5F5</color>
+    <color name="gray_medium">#FF9E9E9E</color>
+    <color name="gray_dark">#FF616161</color>
+    <color name="red_500">#FFF44336</color>
+    <color name="green_500">#FF4CAF50</color>
+    <color name="blue_500">#FF2196F3</color>
+    <color name="orange_500">#FFFF9800</color>
+
+    <!-- Completion Status Colors -->
+    <color name="completed_bg">#FFECFDF5</color>
+    <color name="completed_text">#FF065F46</color>
+    <color name="pending_bg">#FFFFFBEB</color>
+    <color name="pending_text">#FF92400E</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_high">#FFEF4444</color>
+    <color name="priority_medium">#FFF59E0B</color>
+    <color name="priority_low">#FF10B981</color>
+
+    <!-- Card and Component Colors -->
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="divider">#FFE5E7EB</color>
+    <color name="overlay">#80000000</color>
+
+    <!-- Ripple and Touch Feedback -->
+    <color name="ripple_primary">#1A1E40AF</color>
+    <color name="ripple_surface">#1A6B7280</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#FF1E40AF</color>
+    <color name="gradient_end">#FF6366F1</color>
+</resources>

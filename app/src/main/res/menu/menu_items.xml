@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Sort"
+        app:showAsAction="ifRoom">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/sort_by_name_asc"
+                    android:title="Name (A-Z)" />
+                <item
+                    android:id="@+id/sort_by_name_desc"
+                    android:title="Name (Z-A)" />
+                <item
+                    android:id="@+id/sort_by_date_asc"
+                    android:title="Date (Oldest first)" />
+                <item
+                    android:id="@+id/sort_by_date_desc"
+                    android:title="Date (Newest first)"
+                    android:checked="true" />
+                <item
+                    android:id="@+id/sort_by_status"
+                    android:title="By Status (Incomplete first)" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_mark_all_complete"
+        android:title="Mark All Complete"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_mark_all_incomplete"
+        android:title="Mark All Incomplete"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_clear_completed"
+        android:title="Clear Completed"
+        app:showAsAction="never" />
+
+</menu>
